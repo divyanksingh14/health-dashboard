@@ -1,0 +1,15 @@
+# Local credentials and personal health data
+config.json
+*.xml
+*.fit
+*.tcx
+*.gpx
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+
+# Editor / OS files
+.DS_Store
+Thumbs.db
+.vscode/
