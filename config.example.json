@@ -1,0 +1,11 @@
+{
+  "sources": ["demo"],
+  "goal_time": "3:59:00",
+  "calorie_target": 2600,
+  "water_target_ml": 3000,
+  "plan_start": "2026-10-05",
+  "garmin": {"email": "you@example.com", "password": ""},
+  "strava": {"client_id": "", "client_secret": "", "refresh_token": ""},
+  "apple_health": {"export_path": "/path/to/apple_health_export/export.xml"},
+  "anthropic_api_key": ""
+}
